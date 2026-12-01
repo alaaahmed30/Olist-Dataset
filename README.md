@@ -16,7 +16,6 @@ A four-page, interactive Power BI report built on the Olist Brazilian e-commerce
 | Metric | Value |
 |---|---|
 | Total Revenue | 13.59M |
-| Revenue Growth (YoY) | [X]% ([year] vs. [previous year]) |
 | Total Orders | 99K |
 | Total Customers | 96K |
 | Repeat Customers | 3K |
